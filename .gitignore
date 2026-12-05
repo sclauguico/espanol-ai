@@ -1,0 +1,18 @@
+# Python environments
+.venv/
+.venv_backup/
+
+# Python generated files
+__pycache__/
+.ipynb_checkpoints/
+
+# Quarto generated files
+_site/
+.quarto/
+
+# Local system files
+.DS_Store
+
+# Environment variables
+.env
+.env.*

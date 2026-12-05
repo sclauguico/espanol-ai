@@ -1,0 +1,243 @@
+/*-- scss:defaults --*/
+
+// Core color palette
+$body-bg: #0D1117;
+$body-color: #E6EDF3;
+
+$primary: #80AAFF;
+$secondary: #8492A8;
+$success: #6DDAB4;
+$warning: #EDC475;
+$info: #B6A2F4;
+
+// Links
+$link-color: #80AAFF;
+$link-hover-color: #6DDAB4;
+
+// Typography
+$font-family-sans-serif: "Inter", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+$font-family-monospace: "JetBrains Mono",
+    "SF Mono", Consolas, monospace;
+
+$font-size-base: 1rem;
+$line-height-base: 1.75;
+
+// Headings
+$headings-color: #E6EDF3;
+$headings-font-weight: 600;
+
+// Code
+$code-color: #6DDAB4;
+$code-block-bg: #161B22;
+$code-block-border-left: #80AAFF;
+
+// Borders
+$border-color: #263344;
+$border-radius: 0.5rem;
+
+// Navigation
+$navbar-bg: #0D1117;
+$navbar-fg: #E6EDF3;
+$sidebar-bg: #111720;
+
+
+/*-- scss:rules --*/
+
+// Main page
+body {
+    background-color: #0D1117;
+    color: #E6EDF3;
+}
+
+// Navigation bar
+.navbar {
+    border-bottom: 1px solid #263344;
+}
+
+// Website title
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+// Sidebar
+#quarto-sidebar {
+    background-color: #111720;
+    border-right: 1px solid #263344;
+}
+
+// Sidebar links
+.sidebar-item-text {
+    color: #8492A8;
+    font-size: 0.9rem;
+}
+
+.sidebar-item-text:hover {
+    color: #E6EDF3;
+}
+
+.sidebar-item-text.active,
+.sidebar-link.active {
+    color: #80AAFF !important;
+    font-weight: 600;
+}
+
+// Main headings
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: -1.5px;
+    font-weight: 650;
+}
+
+h2 {
+    font-size: 1.6rem;
+    letter-spacing: -0.5px;
+    margin-top: 2.5rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid #263344;
+}
+
+h3 {
+    color: #80AAFF;
+    font-size: 1.2rem;
+    margin-top: 1.8rem;
+}
+
+// Subtitle
+.subtitle {
+    color: #8492A8;
+    font-size: 1.1rem;
+}
+
+// Code blocks
+div.sourceCode {
+    background-color: #161B22;
+    border: 1px solid #263344;
+    border-radius: 8px;
+    padding: 0.5rem;
+}
+
+// Inline code
+p code, li code {
+    color: #6DDAB4;
+    background-color: #193B35;
+    border-radius: 4px;
+    padding: 2px 5px;
+}
+
+// Notebook output
+.cell-output {
+    margin-top: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.cell-output-stdout pre {
+    background-color: #111720;
+    color: #6DDAB4;
+    border: 1px solid #263344;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+// Tables
+table {
+    border-color: #263344;
+}
+
+thead {
+    background-color: #1F3045;
+    color: #80AAFF;
+}
+
+tbody tr:hover {
+    background-color: #161B22;
+}
+
+// Mathematical equations
+.math.display {
+    padding: 1.2rem;
+    margin: 1.5rem 0;
+    background-color: #111720;
+    border: 1px solid #263344;
+    border-radius: 8px;
+}
+
+// Figures
+.cell-output-display img {
+    border: 1px solid #263344;
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+// Figure captions
+figcaption {
+    color: #8492A8;
+    font-size: 0.85rem;
+}
+
+// Table of contents
+#TOC {
+    font-size: 0.85rem;
+}
+
+#TOC a {
+    color: #8492A8;
+}
+
+#TOC a.active {
+    color: #6DDAB4;
+}
+
+// Selected text
+::selection {
+    background-color: #24466B;
+    color: #E6EDF3;
+}
+
+// Horizontal dividers
+hr {
+    border-color: #263344;
+}
+
+// Blockquotes
+blockquote {
+    border-left: 3px solid #6DDAB4;
+    background-color: #111720;
+    color: #8492A8;
+    padding: 1rem;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Navigation overrides */
+
+.navbar {
+    background-color: #0D1117 !important;
+    border-bottom: 1px solid #263344;
+}
+
+.navbar-brand {
+    color: #80AAFF !important;
+}
+
+#quarto-sidebar {
+    background-color: #111720 !important;
+}
+
+body {
+    background-color: #0D1117 !important;
+    color: #E6EDF3;
+}
+
+.sidebar-link.active {
+    color: #80AAFF !important;
+}
+
+.breadcrumb {
+    background-color: #161B22 !important;
+}
+
+#TOC a.active {
+    color: #6DDAB4 !important;
+}

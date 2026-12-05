@@ -1,0 +1,24 @@
+---
+title: "Español AI"
+subtitle: "AI Engineering Field Notes"
+---
+
+## Two learning journeys, one project.
+
+An exploration of AI engineering concepts through my Spanish
+language learning journey.
+
+This project documents how AI systems work under the
+hood through mathematical intuition, Python experiments,
+and computational visualizations.
+
+## Field Notes
+
+### 01 — Tokenization
+
+How computers transform human language into numerical
+representations.
+
+[Explore the notebook](notebooks/01_tokenization.ipynb)
+
+*More experiments to come.*

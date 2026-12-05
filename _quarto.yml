@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Español AI"
+  description: "Exploring AI engineering through language learning."
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - section: "AI Engineering Foundations"
+        contents:
+          - href: notebooks/01_tokenization.ipynb
+            text: "01 — Tokenization"
+
+format:
+  html:
+    theme:
+      - darkly
+      - theme.scss
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-fold: false
+    code-overflow: scroll
+    highlight-style: github-dark
+
+execute:
+  enabled: false
